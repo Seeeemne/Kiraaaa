@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Семён & Кира</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <audio id="bgMusic" loop>
+    <source src="assets/audio/love-song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div class="background">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <main class="site">
+
+    <section class="start-screen" id="startScreen">
+      <div class="heart-scene">
+        <div class="small-hearts" id="smallHearts"></div>
+
+        <button class="big-heart" id="heartButton" aria-label="Открыть сайт">
+          <span>♥</span>
+        </button>
+      </div>
+
+      <div class="start-text">
+        <p>Нажми на сердце</p>
+      </div>
+    </section>
+
+    <section class="love-screen" id="loveScreen">
+      <div class="content-card">
+
+        <div class="title-block">
+          <p class="subtitle">Наша история началась</p>
+          <h2>25 мая</h2>
+        </div>
+
+        <div class="photos">
+          <div class="photo-card left-photo">
+            <img src="assets/images/semen.jpg" alt="Семён" />
+            <span>Семён</span>
+          </div>
+
+          <div class="center-heart">♥</div>
+
+          <div class="photo-card right-photo">
+            <img src="assets/images/kira.jpg" alt="Кира" />
+            <span>Кира</span>
+          </div>
+        </div>
+
+        <div class="timer-block">
+          <p>Мы вместе уже</p>
+
+          <div class="timer" id="timer">
+            <div class="time-item">
+              <strong id="days">0</strong>
+              <span>дней</span>
+            </div>
+
+            <div class="time-item">
+              <strong id="hours">0</strong>
+              <span>часов</span>
+            </div>
+
+            <div class="time-item">
+              <strong id="minutes">0</strong>
+              <span>минут</span>
+            </div>
+
+            <div class="time-item">
+              <strong id="seconds">0</strong>
+              <span>секунд</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="love-text">
+          Самое красивое в этом мире — это моменты, которые мы создаём вместе.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
